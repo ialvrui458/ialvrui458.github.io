@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    background-color: #eef2f7;
+    color: #1a202c;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #003791;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 24px;
+    border-bottom: 2px solid #0070d1;
+    padding-bottom: 6px;
+}
+
+h3 {
+    font-size: 19px;
+    color: #0055b8;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: #003791;
+    padding: 16px 24px;
+}
+
+.menu-links, .menu-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+
+section {
+    background-color: #ffffff;
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+
+.destacado {
+    background-color: #e6f0ff;
+    border-left: 4px solid #0070d1;
+    padding: 12px 16px;
+}
+
+
+#juegos-exclusivos {
+    background-color: #f8fafc;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 16px;
+    border-radius: 4px;
+}
+
+
+.contenido-flexible {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.texto-flexible {
+    flex: 1;
+}
+
+.imagen-lateral {
+    max-width: 280px;
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .contenido-flexible {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .imagen-lateral {
+        max-width: 100%;
+    }
+}
+
+
+.campo-formulario {
+    margin-bottom: 16px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    background-color: #003791;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #0055b8;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-size: 15px;
+}
+
+footer a {
+    color: #93c5fd;
+}
+
+
+.ficha-item {
+    border-top: 1px solid #cbd5e1;
+    padding-top: 20px;
+    margin-top: 24px;
+}
+

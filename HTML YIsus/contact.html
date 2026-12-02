@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- Nombre y Apellidos | 2º Bachillerato | TIC II | Formulario de contacto -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Universo PlayStation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <div class="menu-links">
+            <a href="index.html">Volver al inicio</a>
+            <a href="index.html#consolas-sobremesa">Consolas</a>
+            <a href="index.html#portatiles">Portátiles</a>
+            <a href="index.html#juegos-exclusivos">Juegos</a>
+        </div>
+        <div class="menu-actions">
+            <a href="https://www.playstation.com/es-es/" target="_blank" rel="noopener">Web oficial PlayStation</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Contacto y Encuesta Gamer</h1>
+
+        <section id="formulario-contacto">
+            <h2>Envía tu mensaje</h2>
+            <p>¿Cuál es tu consola o saga favorita de Sony? Rellena el siguiente formulario para compartir tu opinión sobre la historia de PlayStation.</p>
+
+            <form action="#" method="post">
+                <div class="campo-formulario">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <div class="campo-formulario">
+                    <p><strong>¿Qué consola PlayStation tienes o te gustaría tener?</strong></p>
+                    <label for="consola-ps5">
+                        <input type="radio" id="consola-ps5" name="consola_favorita" value="ps5" checked> PlayStation 5
+                    </label>
+                    <label for="consola-ps4">
+                        <input type="radio" id="consola-ps4" name="consola_favorita" value="ps4"> PlayStation 4
+                    </label>
+                    <label for="consola-clasica">
+                        <input type="radio" id="consola-clasica" name="consola_favorita" value="clasica"> PS1 / PS2 / PS3
+                    </label>
+                </div>
+
+                <div class="campo-formulario">
+                    <p><strong>¿Qué géneros prefieres jugar?</strong></p>
+                    <label for="gen-accion">
+                        <input type="checkbox" id="gen-accion" name="generos" value="accion"> Acción y aventura
+                    </label>
+                    <label for="gen-rpg">
+                        <input type="checkbox" id="gen-rpg" name="generos" value="rpg"> Rol (RPG)
+                    </label>
+                    <label for="gen-plataformas">
+                        <input type="checkbox" id="gen-plataformas" name="generos" value="plataformas"> Plataformas
+                    </label>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="saga">Saga favorita de PlayStation Studios:</label>
+                    <select id="saga" name="saga">
+                        <option value="">Elige una saga</option>
+                        <option value="gow">God of War</option>
+                        <option value="horizon">Horizon</option>
+                        <option value="spiderman">Marvel's Spider-Man</option>
+                        <option value="tlou">The Last of Us</option>
+                        <option value="gran-turismo">Gran Turismo</option>
+                    </select>
+                </div>
+
+                <button type="submit">Enviar formulario</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tu Nombre y Apellidos - 2º Bachillerato (TIC II)</p>
+        <p><a href="index.html">Volver a la página principal</a></p>
+    </footer>
+
+</body>
+</html>
